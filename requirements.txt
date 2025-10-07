@@ -1,0 +1,9 @@
+# requirements.txt
+pandas
+yfinance
+requests
+python-dotenv
+google-generativeai
+transformers
+torch
+scikit-learn
